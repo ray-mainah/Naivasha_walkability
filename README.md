@@ -56,3 +56,7 @@ The notebook uses the saved data. Delete the files in `data/` to download the la
 - Large sites are reduced to one point inside them, not their entrance.
 - Scores count junctions, not people, and ignore pavements, crossings, slope and safety.
 - The comparison reruns the first version's method on current data, so its numbers differ slightly from the original map.
+
+## Licence
+
+The code is under the [MIT License](LICENSE). It does not cover third-party data: the OpenStreetMap data in `data/`, and data derived from it, stay under the Open Database License.
