@@ -1,0 +1,5 @@
+,services,mean score,median,max,junctions with none,% with none
+"Straight line, points only (first version)",6.0,1.49,0.0,6.0,360.0,61.7
+"Straight line, all services",13.0,3.16,2.0,11.0,94.0,16.1
+"Network, points only",6.0,0.85,0.0,6.0,420.0,72.0
+"Network, all services (new result)",13.0,1.62,1.0,10.0,283.0,48.5
