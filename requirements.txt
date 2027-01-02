@@ -1,0 +1,9 @@
+geopandas==1.2.1
+jupyter
+matplotlib==3.11.2
+networkx==3.7
+numpy
+osmnx==2.2.0
+pandas==3.1.2
+scikit-learn==1.10.0
+scipy==1.18.1
